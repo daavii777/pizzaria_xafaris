@@ -1,0 +1,3 @@
+-Utilização do Colorama
+-Finalização deste trabalho
+-espero que não haja nenhum problemakkk, fiquei muito tempo vendo se havia algo
